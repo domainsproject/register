@@ -1,0 +1,14 @@
+
+{
+  "description": "Personal portfolio website",
+  "domain": "owns.it.com",
+  "subdomain": "mariaportfolio",
+  "owner": {
+    "repo": "https://github.com/maria03o/portfolio",
+    "email": "mariaboukabous11@gmail.com"
+  },
+  "record": {
+    "CNAME": "mariaboukabous-portfolio.netlify.app"
+  },
+  "proxied": false
+}
