@@ -1,0 +1,13 @@
+{
+  "description": "Blackjack trainer web app",
+  "domain": "owns.it.com",
+  "subdomain": "blackjacktrainer",
+  "owner": {
+    "repo": "https://github.com/DasD1337/blackjack-trainer",
+    "email": "d.boehmler95@gmail.com"
+  },
+  "record": {
+    "A": ["46.224.227.69"]
+  },
+  "proxied": false
+}
