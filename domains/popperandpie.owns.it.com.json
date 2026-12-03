@@ -1,0 +1,18 @@
+{
+  "description": "Official POPPER & PIE informational website",
+  "domain": "owns.it.com",
+  "subdomain": "popperandpie",
+  "owner": {
+    "repo": "https://github.com/fadi0o0/popper-and-pie-app",
+    "email": "mfadi6040@gmail.com"
+  },
+  "record": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ]
+  },
+  "proxied": false
+}
