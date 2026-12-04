@@ -1,10 +1,10 @@
 {
-  "description": "Official POPPER & PIE informational website",
+  "description": "Digital Core Solutions official website and portfolio, featuring POPPER & PIE as a showcased project",
   "domain": "owns.it.com",
   "subdomain": "popperandpie",
   "owner": {
-    "repo": "https://github.com/fadi0o0/popper-and-pie-app",
-    "email": "mfadi6040@gmail.com"
+    "repo": "https://github.com/fadi0o0/popperandpie-website",
+    "email": "infofadis58@gmail.com"
   },
   "record": {
     "A": [
