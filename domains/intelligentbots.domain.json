@@ -1,0 +1,13 @@
+{
+  "description": "IntelligentBots Store - Online Store and Web Application",
+  "domain": "owns.it.com",
+  "subdomain": "intelligentbots",
+  "owner": {
+    "repo": "https://github.com/barish980khan-png/intelligentbots-storeOffical",
+    "email": "info.intelligentbots@gmail.com"
+  },
+  "record": {
+    "CNAME": "intelligentbots-store.vercel.app"
+  },
+  "proxied": false
+}
