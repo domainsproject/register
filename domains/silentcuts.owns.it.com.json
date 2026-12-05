@@ -1,0 +1,13 @@
+{
+  "description": "SILENT CUTS - professional video editing portfolio and booking site",
+  "domain": "owns.it.com",
+  "subdomain": "silentcuts",
+  "owner": {
+    "repo": "https://github.com/silentcuts/silentcuts",
+    "email": "eklavyraval@gmail.com"
+  },
+  "record": {
+    "CNAME": "silentcuts.github.io"
+  },
+  "proxied": false
+}
