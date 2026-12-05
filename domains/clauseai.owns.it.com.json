@@ -1,0 +1,12 @@
+{
+    "description": "Clause AI - AI-powered contract analysis and document review SaaS",
+    "domain": "owns.it.com",
+    "subdomain": "clauseai",
+    "owner": {
+        "repo": "https://github.com/ssihheon-sys/clause-ai"
+    },
+    "record": {
+        "CNAME": "delicate-pond-3de2.ssihheon.workers.dev"
+    },
+    "proxied": true
+}
