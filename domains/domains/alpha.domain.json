@@ -1,0 +1,13 @@
+{
+  "description": "Personal portfolio website of Alpha.HR",
+  "domain": "owns.it.com",
+  "subdomain": "alpha",
+  "owner": {
+    "repo": "https://github.com/alpha-hr-bd/portfolio.ahr",
+    "email": "ershadaislam@gmail.com"
+  },
+  "record": {
+    "CNAME": "alpha-hr-bd.github.io"
+  },
+  "proxied": false
+}
