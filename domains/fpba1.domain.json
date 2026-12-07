@@ -1,0 +1,13 @@
+{
+    "description": "FPBA1 - sitio web y chat comunitario",
+    "domain": "owns.it.com",
+    "subdomain": "fpba1",
+    "owner": {
+        "repo": "https://github.com/abdelznaidi32-gif/FPBA1",
+        "email": "abdelznaidi32@gmail.com"
+    },
+    "record": {
+        "CNAME": "abdelznaidi32-gif.github.io"
+    },
+    "proxied": false
+}
