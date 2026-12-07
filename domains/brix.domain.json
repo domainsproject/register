@@ -1,0 +1,13 @@
+{
+  "description": "A minimal personal website that displays Hola.",
+  "domain": "owns.it.com",
+  "subdomain": "brix",
+  "owner": {
+    "repo": "https://github.com/lynnontop1-png/brix-hola",
+    "email": "350338129+lynnontop1-png@users.noreply.github.com"
+  },
+  "record": {
+    "CNAME": "brix-hola.pages.dev"
+  },
+  "proxied": false
+}
