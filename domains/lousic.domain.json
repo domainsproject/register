@@ -1,0 +1,14 @@
+
+{
+  "description": "Official website of Lousic Entertainment, a music and entertainment platform.",
+  "domain": "owns.it.com",
+  "subdomain": "lousic",
+  "owner": {
+    "repo": "https://github.com/lousic816/lousic-entertainment",
+    "email": "lousicentertainment@gmail.com"
+  },
+  "record": {
+    "CNAME": "lousic816.github.io"
+  },
+  "proxied": false
+}
