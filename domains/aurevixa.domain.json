@@ -1,0 +1,15 @@
+
+{
+  "description": "Aurevixa - Business and creator collaboration platform",
+  "domain": "owns.it.com",
+  "subdomain": "aurevixa",
+  "owner": {
+    "repo": "https://github.com/yusuf123bott/register",
+    "email": "allahbg183@gmail.com"
+  },
+  "record": {
+    "MX": [],
+    "TXT": []
+  },
+  "proxied": false
+}
