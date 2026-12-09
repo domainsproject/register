@@ -1,0 +1,15 @@
+{
+    "description": "won4zy",
+    "domain": "owns.it.com",
+    "subdomain": "won4zy",
+    "owner": {
+        "repo": "https://github.com/won4zy",
+        "email": "GITHUB HESABINA BAĞLI E-POSTAN"
+    },
+    "record": {
+        "CNAME": [
+            "won4zy.github.io"
+        ]
+    },
+    "proxied": false
+}
