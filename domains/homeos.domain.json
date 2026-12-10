@@ -1,0 +1,13 @@
+{
+  "description": "HOMEOS - A research platform for computational neuroscience, biomedical AI, and digital brain modeling.",
+  "domain": "owns.it.com",
+  "subdomain": "homeos",
+  "owner": {
+    "repo": "https://github.com/aphrosa/homeos-hf-self-deploy",
+    "email": "1317500502@qq.com"
+  },
+  "record": {
+    "CNAME": "aphrosa.github.io"
+  },
+  "proxied": false
+}
