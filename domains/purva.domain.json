@@ -1,0 +1,12 @@
+{
+  "description": "Personal portfolio website showcasing my projects, technical skills, and academic work.",
+  "domain": "owns.it.com",
+  "subdomain": "purva",
+  "owner": {
+    "repo": "https://github.com/Purva0210/purva-portfolio"
+  },
+  "record": {
+    "CNAME": "Purva0210.github.io"
+  },
+  "proxied": false
+}
