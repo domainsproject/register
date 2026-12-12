@@ -1,0 +1,13 @@
+{
+  "description": "Maaref marketplace platform for discovering services, products, restaurants and local providers.",
+  "domain": "owns.it.com",
+  "subdomain": "maaref-market",
+  "owner": {
+    "repo": "https://github.com/mohamed01111881242-jpg/Mohammed-power-steel-",
+    "email": "mohamed01111881242@gmail.com"
+  },
+  "record": {
+    "CNAME": "mohamed01111881242-jpg.github.io"
+  },
+  "proxied": false
+}
