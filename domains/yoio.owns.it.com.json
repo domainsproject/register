@@ -1,0 +1,13 @@
+{
+    "description": "yoio is a rule-based chatbot, no AI, trying to be communicative to the whole world. Personal, free, non-commercial project.",
+    "domain": "owns.it.com",
+    "subdomain": "yoio",
+    "owner": {
+        "repo": "https://github.com/bitchballout/yoio-bot",
+        "email": "max928797@gmail.com"
+    },
+    "record": {
+        "CNAME": "yoio-2tq.pages.dev"
+    },
+    "proxied": false
+}
