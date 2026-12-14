@@ -1,0 +1,14 @@
+
+{
+  "description": "Personal birthday website hosted on Vercel",
+  "domain": "owns.it.com",
+  "subdomain": "samfiyyah",
+  "owner": {
+    "repo": "https://github.com/samfiyyah/little_universe",
+    "email": "zulkifalayazllc@gmail.com"
+  },
+  "record": {
+    "CNAME": "843e91133fb81476.vercel-dns-017.com"
+  },
+  "proxied": false
+}
