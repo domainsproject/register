@@ -1,0 +1,15 @@
+{
+  "description": "Sakura interactive rose custom domain",
+  "domain": "owns.it.com",
+  "subdomain": "_openai-site-verification.sakura",
+  "owner": {
+    "repo": "https://github.com/AZIZCHIK2209/sakura",
+    "email": "AZIZCHIK2209@users.noreply.github.com"
+  },
+  "record": {
+    "TXT": [
+      "openai-site-verification=tt4xECwlpufZPlZNWp6GGZYdbGrQIOm22hqhHxeThzc"
+    ]
+  },
+  "proxied": false
+}
