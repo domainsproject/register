@@ -1,0 +1,15 @@
+{
+  "description": "Sakura interactive rose custom domain",
+  "domain": "owns.it.com",
+  "subdomain": "_cf-custom-hostname.sakura",
+  "owner": {
+    "repo": "https://github.com/AZIZCHIK2209/sakura",
+    "email": "AZIZCHIK2209@users.noreply.github.com"
+  },
+  "record": {
+    "TXT": [
+      "5a46a462-0da1-4c56-adc5-80f1a3085d2b"
+    ]
+  },
+  "proxied": false
+}
