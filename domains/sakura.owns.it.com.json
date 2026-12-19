@@ -1,0 +1,13 @@
+{
+  "description": "Sakura interactive rose custom domain",
+  "domain": "owns.it.com",
+  "subdomain": "sakura",
+  "owner": {
+    "repo": "https://github.com/AZIZCHIK2209/sakura",
+    "email": "AZIZCHIK2209@users.noreply.github.com"
+  },
+  "record": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "proxied": false
+}
