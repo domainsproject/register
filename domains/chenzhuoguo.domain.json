@@ -1,0 +1,13 @@
+{
+  "description": "Personal portfolio website for music composition, sound design and academic research.",
+  "domain": "owns.it.com",
+  "subdomain": "chenzhuoguo",
+  "owner": {
+    "repo": "https://github.com/peter20020117-web/guoqing-yun",
+    "email": "chenzhuoguo27@gmail.com"
+  },
+  "record": {
+    "CNAME": "peter20020117-web.github.io"
+  },
+  "proxied": false
+}
