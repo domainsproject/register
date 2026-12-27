@@ -1,0 +1,15 @@
+{
+    "description": "Personal email server",
+    "domain": "owns.it.com",
+    "subdomain": "planica",
+    
+    "owner": {
+        "repo": "https://github.com/avdija",
+        "email": "planica@hotmail.com"
+    },
+    
+    "record": {
+        "mx": ["lt.iqq.se"]
+    },
+
+}
