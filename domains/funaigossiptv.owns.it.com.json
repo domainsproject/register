@@ -1,0 +1,13 @@
+{
+  "description": "FUNAI GOSSIP TV (FGT) campus newsroom website for FUNAI students: campus news, anonymous box, giveaways, debate polls and Top Fans.",
+  "domain": "owns.it.com",
+  "owner": {
+    "email": "henrychigozie4455@gmail.com",
+    "repo": "https://github.com/henrychigozie4455-lang/FUNAI_GOSSIP_TV"
+  },
+  "proxied": false,
+  "record": {
+    "CNAME": "funai-gossip-tv.netlify.app"
+  },
+  "subdomain": "funaigossiptv"
+}
