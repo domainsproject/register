@@ -1,0 +1,13 @@
+{
+    "description": "Krishna's Projects - personal hub for OmniChat and other projects",
+    "domain": "owns.it.com",
+    "subdomain": "krisnasproject",
+    "owner": {
+        "repo": "https://github.com/royk6376-eng/krisnasproject",
+        "email": "358354557+royk6376-eng@users.noreply.github.com"
+    },
+    "record": {
+        "CNAME": "royk6376-eng.github.io"
+    },
+    "proxied": false
+}
