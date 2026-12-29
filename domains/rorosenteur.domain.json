@@ -1,0 +1,13 @@
+{
+  "description": "Ro&Ro Senteur - Catalogo de perfumeria",
+  "domain": "owns.it.com",
+  "subdomain": "rorosenteur",
+  "owner": {
+    "repo": "https://github.com/danielzamov18/Ro-Ro-Senteur",
+    "email": "danijo630@gmail.com"
+  },
+  "record": {
+    "CNAME": "danielzamov18.github.io"
+  },
+  "proxied": false
+}
