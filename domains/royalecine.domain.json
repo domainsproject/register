@@ -1,0 +1,13 @@
+{
+  "description": "Royale Cine movie website",
+  "domain": "owns.it.com",
+  "subdomain": "royalecine",
+  "owner": {
+    "repo": "https://github.com/jaifai770/Royale-Cine",
+    "email": "jaifai770@gmail.com"
+  },
+  "record": {
+    "CNAME": "jaifai770.github.io"
+  },
+  "proxied": false
+}
