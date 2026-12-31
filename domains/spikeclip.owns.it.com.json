@@ -1,0 +1,14 @@
+
+{
+  "description": "SpikeClip - video clipping and sharing demo project",
+  "domain": "owns.it.com",
+  "subdomain": "spikeclip",
+  "owner": {
+    "repo": "https://github.com/ahMEDhat-7/SpikeClip",
+    "email": "ahmed.medhat.saad77@gmail.com"
+  },
+  "record": {
+    "A": ["51.107.74.80"]
+  },
+  "proxied": false
+}
