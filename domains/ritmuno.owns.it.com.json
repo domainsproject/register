@@ -1,0 +1,16 @@
+{
+  "description": "RITMUNO - Plataforma web",
+  "domain": "owns.it.com",
+  "subdomain": "ritmuno",
+  "owner": {
+    "repo": "https://github.com/ritmunoapp-lab/Ritmuno",
+    "email": "ritmuno.app@gmail.com"
+  },
+  "record": {
+    "CNAME": "proxy-01.pathflo.io",
+    "TXT": [
+      "pathflo-verify=c99e6b2154bd6dc65bbd73d39c3441ff"
+    ]
+  },
+  "proxied": false
+}
