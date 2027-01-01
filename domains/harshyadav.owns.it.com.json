@@ -1,0 +1,13 @@
+{
+  "description": "Personal website and projects by Harsh Yadav.",
+  "domain": "owns.it.com",
+  "subdomain": "harshyadav",
+  "owner": {
+    "repo": "https://github.com/Harsh-yad-bit/Calculator",
+    "email": "harshyadvv11@gmail.com"
+  },
+  "record": {
+    "CNAME": "d7882850707a85a0.vercel-dns-017.com"
+  },
+  "proxied": false
+}
