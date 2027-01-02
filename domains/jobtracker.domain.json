@@ -1,0 +1,13 @@
+{
+  "description": "JobTracker - plataforma para gerenciamento de candidaturas e análise de compatibilidade com inteligência artificial.",
+  "domain": "owns.it.com",
+  "subdomain": "jobtracker",
+  "owner": {
+    "repo": "https://github.com/Mirelli-Cirilo/JobTracker.Frontend",
+    "email": "mariamirellicirilo@gmail.com"
+  },
+  "record": {
+    "CNAME": "8e784da7f0262dde.vercel-dns-017.com"
+  },
+  "proxied": false
+}
